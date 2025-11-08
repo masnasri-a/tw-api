@@ -1,0 +1,4 @@
+requests==2.31.0
+python-dotenv==1.0.0
+kafka-python==2.2.15
+elasticsearch==8.15.0
